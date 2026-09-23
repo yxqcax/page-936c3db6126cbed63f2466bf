@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "eb8121677029e886c637c74f",
+  "owner": "yxqcax",
+  "repo": "page-936c3db6126cbed63f2466bf",
+  "title": "MeiYing",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "936c3db6126cbed63f2466bf",
+      "a": "MeiYing",
+      "b": "2027最新官网",
+      "entity": "MeiYing",
+      "brand": "MeiYing",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "57ab6749198d62609312980bbe7ea57513f4568e54a165411cb36a6520b25ff4",
+      "content": {
+        "primary_entity": "MeiYing",
+        "keyword1": "MeiYing",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择订阅客户端，参照各客户端文档导入 MeiYing 订阅链接。",
+          "AI_CLIENTS_TITLE": "客户端与设备适配",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选 MeiYing 套餐，完成订阅配置即可开始连接。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺",
+          "AI_DESCRIPTION": "，MeiYing 提供基础版、旗舰版与团队版三档订阅，分别对应 3 台、5 台与 20 台设备在线，月流量从 100GB 到 1000GB，适合个人日常、多设备家庭与小型团队按需选择。",
+          "AI_FEATURES_INTRO": "从设备数量、流量大小和订阅周期三个角度整理 MeiYing 的订阅信息。",
+          "AI_FEATURES_TITLE": "套餐、设备与周期",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，旗舰版每月 300GB、5 台设备，团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、平板与电脑分别安装对应客户端，按文档填入订阅链接即可在同一账号下使用。",
+          "AI_FEATURE_TEXT_3": "月付适合短期试用，按年付方案折算后每月支出更低，适合长期稳定使用的用户。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选档",
+          "AI_FEATURE_TITLE_2": "多端订阅配置",
+          "AI_FEATURE_TITLE_3": "月付与年付周期",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，三步即可上手 MeiYing。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "MeiYing 面向海外网络加速场景，提供基础版、旗舰版与团队版订阅，覆盖 3 至 20 台设备在线和 100GB 至 1000GB 月流量，按设备数量与使用周期灵活选择。",
+          "AI_HERO_SUBTITLE": "MeiYing 多设备加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "月付与年付两种计费周期",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备，含 IPLC 专线与优先工单；团队版每月 1000GB、20 台设备，含专属节点与客户经理。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量需求，在基础版、旗舰版与团队版之间确定一档订阅。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量、流量额度与计费周期，核对是否满足当前使用场景。",
+          "AI_STEP_TEXT_3": "按设备系统下载对应客户端，参照客户端文档导入订阅链接并完成配置。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "MeiYing 加速订阅",
+          "AI_FAQ_TITLE": "MeiYing 常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、付费周期与套餐选择。",
+          "AI_FAQ_QUESTION_1": "MeiYing 的套餐如何按设备数量选择？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版为 5 台，团队版为 20 台。先统计日常需要同时在线的手机、电脑等设备总数，再选择对应档位，避免超出上限。",
+          "AI_FAQ_QUESTION_2": "月付和年付在价格上有区别吗？",
+          "AI_FAQ_ANSWER_2": "月付分别为 ¥15、¥35 与 ¥85；按年付则对应 ¥150/年、¥350/年与 ¥850/年。长期使用场景下，年付方式折算到每月的成本更低，适合稳定的日常使用。",
+          "AI_FAQ_QUESTION_3": "旗舰版和团队版的主要差异是什么？",
+          "AI_FAQ_ANSWER_3": "旗舰版每月 300GB 流量，支持 5 台设备，含全节点原生流媒体解锁与 IPLC 专线。团队版流量提升至每月 1000GB，支持 20 台设备，并提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FAQ_QUESTION_4": "如何在客户端中导入订阅？",
+          "AI_FAQ_ANSWER_4": "在对应客户端中找到订阅或配置导入入口，依照客户端文档的步骤添加订阅信息，完成节点加载后即可连接。不同系统的操作位置有所差别，以客户端界面提示为准。",
+          "AI_FAQ_QUESTION_5": "多设备同时使用需要注意什么？",
+          "AI_FAQ_ANSWER_5": "注意所选套餐的在线设备上限，基础版 3 台、旗舰版 5 台、团队版 20 台。若家庭或团队多人使用，可优先考虑设备数量更多的团队版，减少超出限制的情况。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrtsj5ed6llr8d.com",
+    "host": "xn--yfrtsj5ed6llr8d.com"
+  },
+  "file_hashes": {
+    "index.html": "3de44b50d5539067d843b9e567f54c409ebb10252580c9445d34791cf2f8e6b6",
+    "sitemap.xml": "e78a83345b411c727f2f989b65d42fbbdcbe8406c4c06e79ee0c008eb13e4300",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fe7753abda4e58abe8fd88cb83a0d20ee8a232b12309201a220431c1ed0081ec",
+    "robots.txt": "55a3cafdb7177284d2aa272060b279494dca16a51a1d9ff2640fc3a3b92da51e",
+    "17a8a7c07aa61d7d6c3a7f96d101cbf0.txt": "7bd9cdcf91f2dfeef7c00ad7b7fb4f7b2a7cb95a41a3c3e77f041ca77658ca04"
+  },
+  "revision": "5c1ac6cd1787ec244644ffef33ca95e03a0060e5d3f87d76f9c5c94ae762efab"
+}
